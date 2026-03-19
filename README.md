@@ -4,6 +4,7 @@
 
 This project analyzes sales data using **Microsoft Excel**.
 The goal is to explore sales performance by product and city using **pivot tables, charts, and a dashboard**.
+This project answer the most common questions: What's the most buyed item ? Number of sales by city ? What's our stock of each item ? What's our profit in each city? 
 
 This project demonstrates fundamental data analysis skills including:
 
